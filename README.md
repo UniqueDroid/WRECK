@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo/wreck-banner.svg" alt="WRECK – Watch Reverse Engineering &amp; Cracking Kit" width="100%">
+</p>
+
 # WRECK – Watch Reverse Engineering & Cracking Kit
 
 **Blueprint and toolkit for understanding and customising your own Chinese smartwatch – with an AI as your helper.**
@@ -57,6 +61,7 @@ Use `wreck --json …` for machine-readable output.
 ```
 AGENTS.md / CLAUDE.md / llms.txt   entry points for AI agents
 LEGAL.md                           legal framework and repo rules
+assets/logo/                       logo, banner and social preview
 docs/                              playbook, recovery, chips, app layer, evidence, tools, formats
 wreck/                             CLI (Python, standard library only)
 devices/_template/                 empty profile

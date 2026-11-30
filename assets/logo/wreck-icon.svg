@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WRECK logo"><g transform="translate(0 0) scale(1)">
+  <defs><clipPath id="scr"><rect x="68" y="62" width="120" height="132" rx="22"/></clipPath></defs>
+  <rect x="86" y="10" width="84" height="40" rx="10" fill="#30363D"/>
+  <rect x="86" y="206" width="84" height="40" rx="10" fill="#30363D"/>
+  <rect x="204" y="100" width="16" height="40" rx="5" fill="#E6EDF3"/>
+  <rect x="48" y="40" width="160" height="176" rx="42" fill="#161B22" stroke="#E6EDF3" stroke-width="10"/>
+  <rect x="68" y="62" width="120" height="132" rx="22" fill="#0A0D12"/>
+  <g clip-path="url(#scr)">
+    <g stroke="#FF8A00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M200 84 H166 L150 100 V200"/>
+      <path d="M200 120 H178 L166 132 V200"/>
+      <path d="M200 156 H184 V200"/>
+      <path d="M134 200 V182"/>
+    </g>
+    <g fill="#FF8A00"><circle cx="166" cy="84" r="6"/><circle cx="178" cy="120" r="6"/><circle cx="184" cy="156" r="6"/><circle cx="134" cy="180" r="6"/></g>
+    <path d="M60 54 H152 L136 80 L144 92 L122 126 L130 138 L106 172 L112 184 L100 204 H60 Z" fill="#21262D"/>
+    <path d="M152 54 L136 80 L144 92 L122 126 L130 138 L106 172 L112 184 L100 204" fill="none" stroke="#FF8A00" stroke-width="7" stroke-linejoin="miter" stroke-linecap="square"/>
+    <path d="M122 126 L106 128" fill="none" stroke="#FF8A00" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="#E6EDF3" stroke-width="8" stroke-linecap="round"><path d="M94 112 V84"/><path d="M94 112 L112 98"/></g>
+    <circle cx="94" cy="112" r="7" fill="#FF8A00"/>
+  </g>
+</g></svg>
